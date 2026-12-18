@@ -1,0 +1,47 @@
+OK : Inscription et normalisation de l'e-mail
+OK : Connexion correcte
+OK : Refus du mauvais mot de passe
+OK : Refus du compte inconnu
+OK : E-mail unique (insensible à la casse)
+OK : Validation de l'e-mail
+OK : Validation mot de passe trop court
+OK : Confirmation du mot de passe
+OK : PBKDF2 : empreinte et sel distincts, pas de mot de passe en clair
+OK : INSERT JDBC et clés générées
+OK : SELECT et apostrophe via PreparedStatement
+OK : Isolation : les tâches de Ali ne sont pas listées par Sara
+OK : Isolation : lecture par ID bloquée
+OK : Isolation : modification par ID bloquée
+OK : Isolation : suppression par ID bloquée
+OK : Création : chaque compte retrouve uniquement ses tâches
+OK : UPDATE JDBC
+OK : Exception personnalisée : titre vide
+OK : Exception personnalisée : ID inexistant
+OK : Planning : priorité et budget partiel
+OK : Planning exclut les tâches terminées
+OK : Thread rappel détecte l'échéance urgente
+OK : Arrêt propre du thread de rappel
+OK : Thread Pomodoro : pause conserve la durée
+OK : Thread Pomodoro : reprise et fin
+OK : Fin émise exactement une fois
+OK : Réinitialisation du minuteur
+OK : Annulation sans session terminée
+OK : Sauvegarde de session JDBC
+OK : Isolation : l'historique de Ali n'est pas visible par Sara
+OK : Session : association inter-compte impossible
+OK : Objectif : calcul des minutes, pourcentage et reste
+OK : Isolation des objectifs
+OK : Objectif modifiable sans doublon, dépassement autorisé
+OK : Les semaines de révision sont séparées
+OK : Période semaine : du lundi au dimanche
+OK : Validation de l'objectif
+OK : DELETE et historique conservé (ON DELETE SET NULL)
+OK : Retour de CREATE respecte la clé étrangère supprimée
+OK : Session conservée après suppression de sa tâche
+OK : Persistance après réouverture de la base
+OK : Persistance des objectifs
+OK : Persistance de l'authentification
+OK : Migration V1 : conservation des anciennes tâches et sessions
+OK : Migration V1 : seul le premier compte reçoit les données
+OK : Migration réexécutée sans perte ni doublon
+Tous les tests sont réussis.
